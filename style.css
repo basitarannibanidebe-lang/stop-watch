@@ -1,0 +1,140 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: #0b0d14;
+    color: white;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.stopwatch-container {
+    width: 100%;
+    max-width: 480px;
+    background: #151824;
+    padding: 40px 30px;
+    border-radius: 24px;
+    text-align: center;
+    border: 1px solid #252a3b;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4);
+}
+
+h1 {
+    font-size: 25px;
+    font-weight: 800;
+    letter-spacing: 4px;
+}
+
+.subtitle {
+    color: #858ba0;
+    margin-top: 10px;
+    font-size: 13px;
+}
+
+.timer {
+    margin: 55px 0;
+    font-size: 65px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    font-variant-numeric: tabular-nums;
+}
+
+.milliseconds {
+    color: #8b5cf6;
+    font-size: 38px;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+button {
+    padding: 15px;
+    border: none;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+button:hover {
+    transform: translateY(-3px);
+    filter: brightness(1.15);
+}
+
+.start {
+    background: #8b5cf6;
+    color: white;
+}
+
+.pause {
+    background: #252a3b;
+    color: white;
+}
+
+.lap {
+    background: #252a3b;
+    color: white;
+}
+
+.reset {
+    background: #ef4444;
+    color: white;
+}
+
+.lap-section {
+    margin-top: 40px;
+    text-align: left;
+}
+
+.lap-section h2 {
+    font-size: 17px;
+    margin-bottom: 18px;
+}
+
+#lapList {
+    list-style: none;
+    max-height: 180px;
+    overflow-y: auto;
+}
+
+#lapList li {
+    display: flex;
+    justify-content: space-between;
+    padding: 13px 5px;
+    border-bottom: 1px solid #252a3b;
+    font-size: 13px;
+    color: #c4c8d5;
+}
+
+#lapList .empty {
+    color: #777e91;
+    justify-content: center;
+    border: none;
+}
+
+@media (max-width: 480px) {
+    .stopwatch-container {
+        padding: 35px 20px;
+    }
+
+    .timer {
+        font-size: 48px;
+    }
+
+    .milliseconds {
+        font-size: 28px;
+    }
+}
